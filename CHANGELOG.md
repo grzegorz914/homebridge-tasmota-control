@@ -10,6 +10,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - For plugin < v1.8.0 use Homebridge UI <= v5.5.0
 - For plugin >= v1.8.0 use Homebridge UI >= v5.13.0
 
+## [1.9.3] - (17.12.2026)
+
+### Changes
+
+- Node.js 22.12 or newer is required, Node.js 20 is no longer supported
+- dependencies updated to the latest versions
+
 ## [1.9.2] - (10.12.2026)
 
 ### Changes
